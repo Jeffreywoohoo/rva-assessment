@@ -1,0 +1,11 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Generated outputs (reviewers should run the scripts to reproduce)
+output_data/
+
+# OS
+.DS_Store
+Thumbs.db
