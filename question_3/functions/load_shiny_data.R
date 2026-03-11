@@ -2,6 +2,7 @@
 # Loads ADAE records filtered to the safety population for the Shiny app.
 
 library(dplyr)
+library(here)
 
 #' Load ADAE records for the Shiny app, filtered to the safety population
 #'
@@ -18,10 +19,10 @@ library(dplyr)
 #' @return A data frame of ADAE records restricted to the safety population
 #'   and treatment-emergent AEs.
 load_shiny_data <- function(safety_flag = "Y", teae_flag = "Y") {
-  safe_subject_ids <- readRDS(file.path("input_data", "adsl.rds")) |>
+  safe_subject_ids <- readRDS(here("input_data", "adsl.rds")) |>
     filter(SAFFL == safety_flag) |>
     pull(USUBJID)
 
-  readRDS(file.path("input_data", "adae.rds")) |>
+  readRDS(here("input_data", "adae.rds")) |>
     filter(!is.na(TRTEMFL), TRTEMFL == teae_flag, USUBJID %in% safe_subject_ids)
 }

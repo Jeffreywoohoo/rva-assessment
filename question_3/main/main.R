@@ -4,10 +4,11 @@
 #
 # Launch: source("question_3/main/main.R")  OR  shiny::runApp("question_3/main")
 
-source("question_3/functions/load_shiny_data.R")
-source("question_3/functions/read_ae_file.R")
-source("question_3/functions/summarize_ae_severity_filtered.R")
-source("question_3/functions/build_severity_plot.R")
+library(here)
+source(here("question_3/functions/load_shiny_data.R"))
+source(here("question_3/functions/read_ae_file.R"))
+source(here("question_3/functions/summarize_ae_severity_filtered.R"))
+source(here("question_3/functions/build_severity_plot.R"))
 
 library(shiny)
 
