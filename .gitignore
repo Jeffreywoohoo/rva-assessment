@@ -10,3 +10,6 @@ output_data/*
 # OS
 .DS_Store
 Thumbs.db
+
+# Internal test suite
+test_all.R
