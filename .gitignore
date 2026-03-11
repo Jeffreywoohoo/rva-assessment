@@ -4,7 +4,8 @@
 .Rproj.user/
 
 # Generated outputs (reviewers should run the scripts to reproduce)
-output_data/
+output_data/*
+!output_data/.gitkeep
 
 # OS
 .DS_Store
