@@ -136,3 +136,4 @@ saveRDS(pharmaverseadam::adae, "input_data/adae.rds")
 | `dplyr`           | Data wrangling (Q2, Q3)        |
 | `shiny`           | Interactive app (Q3)           |
 | `pharmaverseadam` | Source datasets (ADSL, ADAE)   |
+| `here`            | Project-root-relative paths (Q3) |
